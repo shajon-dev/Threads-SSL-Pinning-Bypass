@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🔐 Threads-SSL-Pinning-Bypass
-📡 Capture and inspect Threads' network traffic on Android — no root required.
+SSL pinning bypass for Threads on Android to inspect HTTPS traffic on non-rooted devices.
 
 > 💡 **GOOD NEWS:** You do **not** need a rooted device to use this! It works flawlessly on **non-rooted** devices and has been successfully tested using **Mitmproxy** in a non-root environment.
 
@@ -10,9 +10,9 @@
 ---
 
 ## 📌 Latest Bypassed and Tested App Details
-- Threads version: **450.0.0.38.78**
-- Edits version: **450.0.0.46.78**
-- Instants version: **449.0.0.53.106**
+- Threads version: **460.0.0.11.74**
+- Edits version: **460.0.0.5.74**
+- Instants version: **459.0.0.54.68**
 - Architecture: **arm64-v8a, armeabi-v7a, x86, x86_64**
 - Tools Used for test: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
 - For any inquiries, please contact me on Telegram [https://t.me/SHAJON](https://t.me/SHAJON)
@@ -21,13 +21,13 @@
 
 ## 🎥 Evidence
 - **Threads:**
-![Threads Android](assets/v450.jpg)
+![Threads Android](assets/v460.png)
 
 - **Edits:**
-![Edits Android](assets/v450_edits.jpg)
+![Edits Android](assets/v460_edits.png)
 
 - **Instants, an Instagram app:**
-![Instants, an Instagram app](assets/v449_instants.jpg)
+![Instants, an Instagram app](assets/v459_instants.png)
 
 ---
 
@@ -70,19 +70,19 @@
     <tr>
       <td rowspan="3" align="center"><b>Threads</b></td>
       <td rowspan="3" align="center"><code>com.instagram.barcelona</code></td>
-      <td align="center">450.0.0.38.78</td>
+      <td align="center">460.0.0.11.74</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
     </tr>
     <tr>
-      <td align="center">421.0.0.50.67</td>
+      <td align="center">420.0.0.58.72</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases">Download Link</a></td>
     </tr>
     <tr>
-      <td align="center">390.0.0.40.81</td>
+      <td align="center">410.0.0.55.71</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases">Download Link</a></td>
@@ -90,19 +90,19 @@
     <tr>
       <td rowspan="3" align="center"><b>Edits</b></td>
       <td rowspan="3" align="center"><code>com.instagram.basel</code></td>
-      <td align="center">450.0.0.46.78</td>
+      <td align="center">460.0.0.5.74</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
     </tr>
     <tr>
-      <td align="center">421.0.0.59.66</td>
+      <td align="center">420.1.0.58.72</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases">Download Link</a></td>
     </tr>
     <tr>
-      <td align="center">390.0.0.47.108</td>
+      <td align="center">410.0.0.62.71</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases">Download Link</a></td>
@@ -110,13 +110,13 @@
     <tr>
       <td rowspan="2" align="center"><b>Instants</b></td>
       <td rowspan="2" align="center"><code>com.instagram.moonshot</code></td>
-      <td align="center">449.0.0.53.106</td>
+      <td align="center">459.0.0.54.68</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
     </tr>
     <tr>
-      <td align="center">427.0.0.0.18</td>
+      <td align="center">431.0.0.0.15</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="4" align="center"><a href="https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases">Download Link</a></td>
@@ -137,22 +137,21 @@
 ---
 
 ## 📱 Requirements
-1. 📱 **No root needed** — runs on any Android phone or emulator. Recommended emulator: **LDPlayer 9 (Android 9)**.
-2. 🔎 **Pick the right architecture (ABI).** Check your device's ABI first (recommended) with the ADB command below — or any device-info app such as CPU-Z — then grab the matching build:
-
+1. **Device Support:** Works on both non-rooted and rooted Android devices or emulators. Recommended emulator: **LDPlayer 9 (Android 9)**.
+2. **Device Architecture (ABI):** Check your device's ABI first using the ADB command below (or a device-info app like CPU-Z), then download the matching build:
    ```bash
    adb shell getprop ro.product.cpu.abi
    ```
-   - 📱 **Real Android phone** → normally **`arm64-v8a`**
-   - 💻 **Emulator (Android 9 / LDPlayer 9)** → normally **`x86_64`**
-3. 🔄 Traffic capture tools: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
+   - **Real Android phone:** usually `arm64-v8a`
+   - **Emulator (Android 9 / LDPlayer 9):** usually `x86_64`
+3. **Traffic Capture Tool:** A proxy tool such as [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/).
 
 ---
 
 ## 🔧 Setup Process
- 1. ⬇️ **Download the patched APK** from the [GitHub Releases](https://github.com/shajon-dev/Threads-SSL-Pinning-Bypass/releases) page, choosing the file that matches your device architecture (`arm64-v8a` / `armeabi-v7a` / `x86` / `x86_64`).
- 2. 📲 **Install the APK** on your Android device (uninstall the original app first if it is already installed).
- 3. 🔄 Configure a proxy and use [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/) to capture and monitor Threads network traffic.
+1. **Download the patched APK:** Open our Telegram bot ([https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)).
+2. **Install the APK:** Install the downloaded APK on your Android device (uninstall the official Threads app first if it is already installed).
+3. **Capture Traffic:** Configure your device's Wi-Fi proxy to point to [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/) to inspect and monitor Threads network traffic.
  4. ✅ **No root required** — this works on non-rooted devices as well.
 
 ---
